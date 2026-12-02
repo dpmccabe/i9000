@@ -11,7 +11,7 @@ import {
   putPlaylist,
 } from '../../internal';
 
-const trackBatchSizes = [150, 150];
+const trackBatchSizes = [1000, 1000];
 
 trackSettings.subscribe(($trackSettings: TrackSettings | undefined): void => {
   void (async (): Promise<void> => {
